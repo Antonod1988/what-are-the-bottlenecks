@@ -1,4 +1,4 @@
 interface:
-  display_name: "What Are the Bottlenecks?"
+  display_name: "Bottleneck"
   short_description: "Find the constraint before optimizing the system"
   default_prompt: "Use $bottleneck to audit this idea or project, identify the real constraints, and rank the next validation steps."
