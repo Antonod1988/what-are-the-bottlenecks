@@ -3,7 +3,7 @@
 ## Prompt
 
 ```text
-Use $what-are-the-bottlenecks in audit mode on this repository.
+Use $bottleneck in audit mode on this repository.
 
 Goal: support 500 concurrent users while keeping p95 API latency below 400 ms
 and allowing a four-person team to release safely every week.

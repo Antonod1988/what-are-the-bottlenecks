@@ -5,7 +5,7 @@ This pattern uses the skill as an analysis step in CI. The agent receives read-o
 ## Prompt template
 
 ```text
-Use $what-are-the-bottlenecks in audit mode.
+Use $bottleneck in audit mode.
 
 Goal: determine whether this release introduces a new constraint or materially worsens
 the current one for the stated service objective.

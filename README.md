@@ -12,7 +12,7 @@ It works from the whole system down to the relevant details. It can start with a
 
 A slow query may be a performance problem without being the product's bottleneck. A storage design may look fine for a demo but become the first scale-breaker. A technically strong bot may be constrained by distribution, provider quotas, conversation-state growth, moderation, human review, or negative unit economics.
 
-`what-are-the-bottlenecks` keeps these categories separate:
+`$bottleneck` keeps these categories separate:
 
 - **current constraint** — limits the stated goal in the current scenario;
 - **emerging constraint** — likely to limit the next milestone or scale transition;
@@ -54,7 +54,7 @@ The skill supports three depths:
 Invoke the skill explicitly:
 
 ```text
-Use $what-are-the-bottlenecks to audit this project.
+Use $bottleneck to audit this project.
 Identify the primary current constraint, what will break first at 10x scale,
 and the cheapest experiment that could disprove your diagnosis.
 ```
@@ -71,27 +71,27 @@ Find the hidden bottlenecks in this AI-agent workflow.
 
 ## Installation
 
-The installable skill is in [`skills/what-are-the-bottlenecks`](skills/what-are-the-bottlenecks).
+The installable skill is in [`skills/bottleneck`](skills/bottleneck).
 
 ### Codex
 
 Copy the skill directory into a personal or repository skill location:
 
 ```text
-~/.agents/skills/what-are-the-bottlenecks/
+~/.agents/skills/bottleneck/
 ```
 
 or:
 
 ```text
-<repository>/.agents/skills/what-are-the-bottlenecks/
+<repository>/.agents/skills/bottleneck/
 ```
 
-Then invoke it with `$what-are-the-bottlenecks`. Restart Codex if the new skill does not appear immediately.
+Then invoke it with `$bottleneck`. Restart Codex if the new skill does not appear immediately.
 
 ### Other Agent Skills-compatible tools
 
-Copy `skills/what-are-the-bottlenecks` into the tool's supported skills directory. The package uses the open Agent Skills layout: a required `SKILL.md`, optional references, and optional UI metadata. It has no API, MCP, runtime, or package dependencies.
+Copy `skills/bottleneck` into the tool's supported skills directory. The package uses the open Agent Skills layout: a required `SKILL.md`, optional references, and optional UI metadata. It has no API, MCP, runtime, or package dependencies.
 
 ## Examples
 
@@ -160,7 +160,7 @@ Its distinct job is cross-layer constraint diagnosis: connect the business or mi
 ├── LICENSE
 ├── examples/
 └── skills/
-    └── what-are-the-bottlenecks/
+    └── bottleneck/
         ├── SKILL.md
         ├── agents/openai.yaml
         └── references/
