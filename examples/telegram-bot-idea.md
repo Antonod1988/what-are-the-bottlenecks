@@ -3,7 +3,7 @@
 ## Prompt
 
 ```text
-Use $what-are-the-bottlenecks in scan mode.
+Use $bottleneck in scan mode.
 
 I want to build a Telegram personal-assistant bot. It remembers every conversation,
 accepts voice messages and files, calls an LLM and web search, and can remind users

@@ -3,7 +3,7 @@
 ## Prompt
 
 ```text
-Use $what-are-the-bottlenecks in deep mode.
+Use $bottleneck in deep mode.
 
 Audit this coding-agent workflow from user request to verified pull request. Include
 planning, context assembly, model calls, tool discovery, repository edits, tests,

@@ -1,5 +1,5 @@
 ---
-name: what-are-the-bottlenecks
+name: bottleneck
 description: Diagnose the constraint that most limits an idea, product, project, codebase, architecture, workflow, AI agent, or operating system from achieving its goal. Use for feasibility reviews, pre-build idea audits, architecture and repository assessments, scaling-readiness checks, delivery slowdowns, reliability or cost investigations, "what will break first?", "why are we stuck?", and requests to find hidden risks or bottlenecks across business, product, people, process, data, dependencies, infrastructure, and code. Do not use for a narrow known performance hotspot when ordinary profiling alone is sufficient.
 ---
 
